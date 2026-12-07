@@ -14,7 +14,7 @@
     "typecheck": "tsc6 -p tsconfig.json"
   },
   "dependencies": {
-    "@babel/runtime": "7.28.6",
+    "@babel/runtime": "8.1.5",
     "@concourse/institutions": "workspace:*",
     "@concourse/contracts": "workspace:*",
     "@expo/metro-runtime": "57.0.3",
