@@ -1,5 +1,7 @@
 # Known issues in the alpha
 
+> Written for alpha testers before the repository was archived. The limitations below still apply; no fixes will follow.
+
 This alpha is for testing. Some things are known not to work yet, or to work
 only in part. This page lists them so you don't spend time reporting them, and
 explains how to report anything else.

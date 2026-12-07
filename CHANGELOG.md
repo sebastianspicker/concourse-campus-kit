@@ -15,6 +15,10 @@ this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 `1.2.0-alpha.1` is the current source candidate. It is not published until the
 matching tag workflow creates the GitHub prerelease and the versioned BFF image.
 
+## [Archived] - 2026-12-07
+
+Archived. The repository is no longer maintained; see ARCHIVE.md.
+
 ## [Unreleased]
 
 ### Changed

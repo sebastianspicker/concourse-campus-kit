@@ -1,5 +1,7 @@
 # Concourse Campus Kit
 
+> **Archived proof of concept.** This repository is no longer maintained and is provided "as is", without warranty or support. This project shows that a campus information app for students can be built from a university's public data with open-source software, instead of licensing a commercial campus-app platform. **Alternatives:** [Modo Campus (Modo Labs)](https://modolabs.com/), [Ex Libris campusM](https://knowledge.exlibrisgroup.com/campusM), [Ready Education](https://www.readyeducation.com/). See [Alternatives](#alternatives).
+
 Public university events, calendars, and rooms in one campus app.
 
 Concourse turns a university's public events pages, calendar feeds, and room
@@ -11,20 +13,19 @@ and an Expo Router client for iOS, Android, and the web.
 <details>
 <summary>Status and limitations</summary>
 
-Concourse is an independent experimental project for presenting public university events,
-calendars and rooms. Developed independently alongside my main professional work. This alpha
-source candidate is a starting point for an institution-specific campus application, not a
-ready-to-use university service. The demos use fixtures; deployment, institutional
-configuration, mobile signing and device validation require separate work. An adopting
-institution is responsible for reviewing and adapting the source, checking data sources and
-accessibility, and operating and securing its deployment. Displayed public information can
-change, so important scheduling or room decisions should be checked against the original
-university source.
+**Project status: archived proof of concept.** This project shows that a campus information
+app for students can be built from a university's public data with open-source software,
+instead of licensing a commercial campus-app platform. It is no longer maintained and is
+provided "as is". Review and test it before reuse; you are responsible for adapting it to
+your needs. The demos use fixtures; deployment, institutional configuration, mobile signing
+and device validation would need separate work. Anyone adopting it is responsible for
+reviewing the source, checking data sources and accessibility, and operating and securing a
+deployment. Displayed public information can change, so important scheduling or room
+decisions should be checked against the original university source.
 
 </details>
 
-This repository is an alpha source candidate. A checkout is not a published
-release, a hosted API, or a signed store build.
+A checkout is not a published release, a hosted API, or a signed store build.
 
 [Open the static demo](https://sebastianspicker.github.io/concourse-campus-kit/) ·
 [Browse the design preview](https://sebastianspicker.github.io/concourse-campus-kit/design-preview/) ·
@@ -186,3 +187,13 @@ pnpm capture:screenshots
   [security reporting](SECURITY.md)
 
 Concourse is licensed under the [MIT License](LICENSE).
+
+## Alternatives
+
+These maintained projects cover similar ground.
+
+| Project | What it is | Type | Link |
+|---|---|---|---|
+| Modo Campus (Modo Labs) | No-code campus app platform for universities | commercial | [modolabs.com](https://modolabs.com/) |
+| Ex Libris campusM | Campus engagement mobile app platform | commercial | [knowledge.exlibrisgroup.com](https://knowledge.exlibrisgroup.com/campusM) |
+| Ready Education | Campus app and student engagement platform | commercial | [readyeducation.com](https://www.readyeducation.com/) |

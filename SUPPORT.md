@@ -1,5 +1,7 @@
 # Support
 
+> **This repository is archived.** It no longer accepts issues, pull requests or security reports, and no fixes will be released. You are welcome to fork it; see [ARCHIVE.md](ARCHIVE.md).
+
 Concourse Campus Kit is a source candidate. Community support covers the public
 connectors, shared schemas, institution packs, documented build paths, and
 reproducible behavior in this repository.

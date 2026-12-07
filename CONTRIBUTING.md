@@ -1,5 +1,7 @@
 # Contributing
 
+> **This repository is archived.** It no longer accepts issues, pull requests or security reports, and no fixes will be released. You are welcome to fork it; see [ARCHIVE.md](ARCHIVE.md).
+
 Thanks for helping. This is a public, credential-free repository, so please do
 not add secrets, private endpoints, protected campus data, or private
 integration code. Participation is governed by the
